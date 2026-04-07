@@ -1,8 +1,5 @@
-\# Calculator
+Создан проект SimpleCalculatorMVVM и базовая структура MVVM
 
-Simple calculator project for Lab 00 and Lab 01
+Добавлены команды, ViewModel и поддержка вычислений
 
-
-
-Development branch created
-
+Завершено тестирование калькулятора и исправлены ошибки ввода
