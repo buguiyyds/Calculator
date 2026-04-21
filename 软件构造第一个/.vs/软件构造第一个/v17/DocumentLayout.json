@@ -1,17 +1,17 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "E:\\study\\\u8F6F\u4EF6\u6784\u9020\\\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A\\",
+  "WorkspaceRootPath": "E:\\study\\Calculator cheng\\\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9D9D4E21-C86A-44C7-ADC0-47E0B73BB6E0}|\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A.csproj|e:\\study\\\u8F6F\u4EF6\u6784\u9020\\\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9D9D4E21-C86A-44C7-ADC0-47E0B73BB6E0}|\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A.csproj|e:\\study\\calculator cheng\\\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9D9D4E21-C86A-44C7-ADC0-47E0B73BB6E0}|\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9D9D4E21-C86A-44C7-ADC0-47E0B73BB6E0}|\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A.csproj|e:\\study\\\u8F6F\u4EF6\u6784\u9020\\\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{9D9D4E21-C86A-44C7-ADC0-47E0B73BB6E0}|\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A.csproj|e:\\study\\calculator cheng\\\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{9D9D4E21-C86A-44C7-ADC0-47E0B73BB6E0}|\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9D9D4E21-C86A-44C7-ADC0-47E0B73BB6E0}|\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A.csproj|e:\\study\\\u8F6F\u4EF6\u6784\u9020\\\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A\\services\\calculatorengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9D9D4E21-C86A-44C7-ADC0-47E0B73BB6E0}|\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A.csproj|e:\\study\\calculator cheng\\\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A\\services\\calculatorengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9D9D4E21-C86A-44C7-ADC0-47E0B73BB6E0}|\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A.csproj|solutionrelative:services\\calculatorengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -22,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Bookmark",
@@ -38,15 +38,35 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "E:\\study\\\u8F6F\u4EF6\u6784\u9020\\\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A\\MainWindow.xaml.cs",
+              "DocumentMoniker": "E:\\study\\Calculator cheng\\\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "MainWindow.xaml.cs",
-              "ToolTip": "E:\\study\\\u8F6F\u4EF6\u6784\u9020\\\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A\\MainWindow.xaml.cs",
+              "ToolTip": "E:\\study\\Calculator cheng\\\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A\\MainWindow.xaml.cs",
               "RelativeToolTip": "MainWindow.xaml.cs",
               "ViewState": "AgIAALsAAAAAAAAAAAAiwNUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -55,28 +75,30 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "E:\\study\\\u8F6F\u4EF6\u6784\u9020\\\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "MainWindow.xaml",
-              "ToolTip": "E:\\study\\\u8F6F\u4EF6\u6784\u9020\\\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A\\MainWindow.xaml",
-              "RelativeToolTip": "MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-10T19:52:55.312Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
               "Title": "CalculatorEngine.cs",
-              "DocumentMoniker": "E:\\study\\\u8F6F\u4EF6\u6784\u9020\\\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A\\Services\\CalculatorEngine.cs",
+              "DocumentMoniker": "E:\\study\\Calculator cheng\\\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A\\Services\\CalculatorEngine.cs",
               "RelativeDocumentMoniker": "Services\\CalculatorEngine.cs",
-              "ToolTip": "E:\\study\\\u8F6F\u4EF6\u6784\u9020\\\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A\\Services\\CalculatorEngine.cs",
+              "ToolTip": "E:\\study\\Calculator cheng\\\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A\\Services\\CalculatorEngine.cs",
               "RelativeToolTip": "Services\\CalculatorEngine.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-10T19:56:57.271Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-10T19:56:57.271Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "E:\\study\\Calculator cheng\\\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "E:\\study\\Calculator cheng\\\u8F6F\u4EF6\u6784\u9020\u7B2C\u4E00\u4E2A\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-10T19:52:55.312Z"
             }
           ]
         }

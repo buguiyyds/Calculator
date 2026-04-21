@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\study\\软件构造\\软件构造第一个\\软件构造第一个.csproj",
+      "projectUniqueName": "E:\\study\\Calculator cheng\\软件构造第一个\\软件构造第一个.csproj",
       "projectName": "软件构造第一个",
-      "projectPath": "E:\\study\\软件构造\\软件构造第一个\\软件构造第一个.csproj",
+      "projectPath": "E:\\study\\Calculator cheng\\软件构造第一个\\软件构造第一个.csproj",
       "packagesPath": "C:\\Users\\a1334\\.nuget\\packages\\",
-      "outputPath": "E:\\study\\软件构造\\软件构造第一个\\obj\\",
+      "outputPath": "E:\\study\\Calculator cheng\\软件构造第一个\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
