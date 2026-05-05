@@ -1,0 +1,121 @@
+<Window x:Class="SimpleCalculatorStructural.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Simple Calculator Structural"
+        Height="650"
+        Width="420"
+        MinHeight="600"
+        MinWidth="380"
+        WindowStartupLocation="CenterScreen"
+        PreviewKeyDown="Window_PreviewKeyDown">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0"
+                   Text="{Binding FormulaDisplay}"
+                   Height="28"
+                   Margin="0,0,0,6"
+                   FontSize="16"
+                   Foreground="Gray"
+                   TextAlignment="Right"
+                   VerticalAlignment="Center"/>
+
+        <TextBox Grid.Row="1"
+                 Text="{Binding Display}"
+                 Height="65"
+                 Margin="0,0,0,10"
+                 FontSize="28"
+                 IsReadOnly="True"
+                 HorizontalContentAlignment="Right"
+                 VerticalContentAlignment="Center"/>
+
+        <Grid Grid.Row="2" Margin="0,0,0,10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Button Grid.Row="0" Grid.Column="0" Content="7" FontSize="22" Margin="5"
+                    Command="{Binding AppendSymbolCommand}" CommandParameter="7"/>
+            <Button Grid.Row="0" Grid.Column="1" Content="8" FontSize="22" Margin="5"
+                    Command="{Binding AppendSymbolCommand}" CommandParameter="8"/>
+            <Button Grid.Row="0" Grid.Column="2" Content="9" FontSize="22" Margin="5"
+                    Command="{Binding AppendSymbolCommand}" CommandParameter="9"/>
+            <Button Grid.Row="0" Grid.Column="3" Content="/" FontSize="22" Margin="5"
+                    Command="{Binding SetOperatorCommand}" CommandParameter="/"/>
+
+            <Button Grid.Row="1" Grid.Column="0" Content="4" FontSize="22" Margin="5"
+                    Command="{Binding AppendSymbolCommand}" CommandParameter="4"/>
+            <Button Grid.Row="1" Grid.Column="1" Content="5" FontSize="22" Margin="5"
+                    Command="{Binding AppendSymbolCommand}" CommandParameter="5"/>
+            <Button Grid.Row="1" Grid.Column="2" Content="6" FontSize="22" Margin="5"
+                    Command="{Binding AppendSymbolCommand}" CommandParameter="6"/>
+            <Button Grid.Row="1" Grid.Column="3" Content="*" FontSize="22" Margin="5"
+                    Command="{Binding SetOperatorCommand}" CommandParameter="*"/>
+
+            <Button Grid.Row="2" Grid.Column="0" Content="1" FontSize="22" Margin="5"
+                    Command="{Binding AppendSymbolCommand}" CommandParameter="1"/>
+            <Button Grid.Row="2" Grid.Column="1" Content="2" FontSize="22" Margin="5"
+                    Command="{Binding AppendSymbolCommand}" CommandParameter="2"/>
+            <Button Grid.Row="2" Grid.Column="2" Content="3" FontSize="22" Margin="5"
+                    Command="{Binding AppendSymbolCommand}" CommandParameter="3"/>
+            <Button Grid.Row="2" Grid.Column="3" Content="-" FontSize="22" Margin="5"
+                    Command="{Binding SetOperatorCommand}" CommandParameter="-"/>
+
+            <Button Grid.Row="3" Grid.Column="0" Content="C" FontSize="22" Margin="5"
+                    Command="{Binding ClearCommand}"/>
+            <Button Grid.Row="3" Grid.Column="1" Content="0" FontSize="22" Margin="5"
+                    Command="{Binding AppendSymbolCommand}" CommandParameter="0"/>
+            <Button Grid.Row="3" Grid.Column="2" Content="." FontSize="22" Margin="5"
+                    Command="{Binding AppendSymbolCommand}" CommandParameter="."/>
+            <Button Grid.Row="3" Grid.Column="3" Content="+" FontSize="22" Margin="5"
+                    Command="{Binding SetOperatorCommand}" CommandParameter="+"/>
+        </Grid>
+
+        <Grid Grid.Row="3">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <Button Grid.Row="0"
+                    Content="="
+                    Height="48"
+                    Margin="0,0,0,10"
+                    FontSize="22"
+                    Command="{Binding CalculateCommand}"/>
+
+            <GroupBox Grid.Row="1" Header="История вычислений" FontSize="16">
+                <ListBox ItemsSource="{Binding HistoryItems}" Margin="8">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal" Margin="0,2,0,2">
+                                <TextBlock Text="{Binding Expression}" FontSize="15"/>
+                                <TextBlock Text=" = " FontSize="15"/>
+                                <TextBlock Text="{Binding ResultText}" FontSize="15" FontWeight="Bold"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </GroupBox>
+        </Grid>
+    </Grid>
+</Window>
