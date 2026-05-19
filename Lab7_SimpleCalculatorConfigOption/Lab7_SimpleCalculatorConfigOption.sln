@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab7_SimpleCalculatorConfigOption", "Lab7_SimpleCalculatorConfigOption.csproj", "{AECB252D-28AD-4840-9C82-6865E9F94748}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AECB252D-28AD-4840-9C82-6865E9F94748}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AECB252D-28AD-4840-9C82-6865E9F94748}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AECB252D-28AD-4840-9C82-6865E9F94748}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AECB252D-28AD-4840-9C82-6865E9F94748}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0AF272EB-272F-4C69-9B03-20CFCCBED5DB}
+	EndGlobalSection
+EndGlobal
