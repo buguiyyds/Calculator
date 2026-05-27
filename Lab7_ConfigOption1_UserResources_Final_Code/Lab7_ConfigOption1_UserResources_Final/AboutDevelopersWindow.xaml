@@ -1,0 +1,58 @@
+<Window x:Class="SimpleCalculatorConfigOption1.AboutDevelopersWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="О разработчиках"
+        Icon="Resources/Images/app_icon.ico"
+        Style="{StaticResource WindowStyle}"
+        Height="640"
+        Width="760"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0"
+                   Text="Информация о разработчиках"
+                   FontSize="24"
+                   FontWeight="Bold"
+                   Foreground="{DynamicResource TextBrush}"
+                   Margin="0,0,0,14"
+                   HorizontalAlignment="Center"/>
+
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Border Grid.Column="0" Style="{StaticResource DeveloperCardStyle}" Margin="0,0,8,0">
+                <StackPanel>
+                    <Image Source="pack://application:,,,/Resources/Images/developer1.jpg"
+                           Height="310"
+                           Stretch="UniformToFill"
+                           Margin="0,0,0,12"/>
+                    <TextBlock Text="{StaticResource Developer1Name}" Style="{StaticResource DeveloperNameTextStyle}"/>
+                    <TextBlock Text="{StaticResource Developer1Group}" Style="{StaticResource DeveloperInfoTextStyle}"/>
+                    <TextBlock Text="{StaticResource Developer1Email}" Style="{StaticResource DeveloperInfoTextStyle}"/>
+                    <TextBlock Text="{StaticResource Developer1Description}" Style="{StaticResource DeveloperDescriptionTextStyle}"/>
+                </StackPanel>
+            </Border>
+
+            <Border Grid.Column="1" Style="{StaticResource DeveloperCardStyle}" Margin="8,0,0,0">
+                <StackPanel>
+                    <Image Source="pack://application:,,,/Resources/Images/developer2.jpg"
+                           Height="310"
+                           Stretch="UniformToFill"
+                           Margin="0,0,0,12"/>
+                    <TextBlock Text="{StaticResource Developer2Name}" Style="{StaticResource DeveloperNameTextStyle}"/>
+                    <TextBlock Text="{StaticResource Developer2Group}" Style="{StaticResource DeveloperInfoTextStyle}"/>
+                    <TextBlock Text="{StaticResource Developer2Email}" Style="{StaticResource DeveloperInfoTextStyle}"/>
+                    <TextBlock Text="{StaticResource Developer2Description}" Style="{StaticResource DeveloperDescriptionTextStyle}"/>
+                </StackPanel>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>

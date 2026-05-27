@@ -1,0 +1,13 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:system="clr-namespace:System;assembly=mscorlib">
+    <system:String x:Key="Developer1Name">Чжао Чэньхао</system:String>
+    <system:String x:Key="Developer1Group">Группа 10701324</system:String>
+    <system:String x:Key="Developer1Email">Email: a1334366696@gmail.com</system:String>
+    <system:String x:Key="Developer1Description">Разработчик интерфейса и логики конфигурации приложения.</system:String>
+
+    <system:String x:Key="Developer2Name">Чэн Синьци</system:String>
+    <system:String x:Key="Developer2Group">Группа 10701324</system:String>
+    <system:String x:Key="Developer2Email">Email: a1334366696@gmail.com</system:String>
+    <system:String x:Key="Developer2Description">Разработчик ресурсов приложения и тестирования интерфейса.</system:String>
+</ResourceDictionary>

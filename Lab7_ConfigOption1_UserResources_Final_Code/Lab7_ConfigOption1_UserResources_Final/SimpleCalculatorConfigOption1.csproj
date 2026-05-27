@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <ApplicationIcon>Resources\Images\app_icon.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Update="Configuration\appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Resources\Images\app_icon.ico" />
+    <Resource Include="Resources\Images\app_logo.png" />
+    <Resource Include="Resources\Images\developer1.jpg" />
+    <Resource Include="Resources\Images\developer2.jpg" />
+    <Resource Include="Resources\Sounds\button_click.wav" />
+    <Resource Include="Resources\Sounds\success.wav" />
+  </ItemGroup>
+
+</Project>
